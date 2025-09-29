@@ -1,0 +1,135 @@
+# Sample configuration file for POI Management System
+poi_types:
+  - name: museum
+    attributes:
+      opening_hours: "9:00-17:00"
+      entry_fee: "10 USD"
+      parking: "available"
+  
+  - name: park
+    attributes:
+      opening_hours: "6:00-22:00"
+      entry_fee: "free"
+      facilities: "playground, walking trails"
+  
+  - name: restaurant
+    attributes:
+      opening_hours: "11:00-23:00"
+      cuisine: "various"
+      price_range: "$$"
+
+pois:
+  - name: National History Museum
+    x: 150
+    y: 200
+    type: museum
+    attributes:
+      opening_hours: "10:00-18:00"
+      entry_fee: "15 USD"
+      exhibitions: "ancient artifacts, natural history"
+  
+  - name: Central Park
+    x: 500
+    y: 500
+    type: park
+    attributes:
+      opening_hours: "24/7"
+      area: "50 hectares"
+      facilities: "lake, sports fields, picnic areas"
+  
+  - name: Art Gallery Downtown
+    x: 300
+    y: 250
+    type: museum
+    attributes:
+      opening_hours: "11:00-19:00"
+      entry_fee: "12 USD"
+      exhibitions: "contemporary art, sculptures"
+  
+  - name: Riverside Park
+    x: 700
+    y: 400
+    type: park
+    attributes:
+      opening_hours: "6:00-20:00"
+      facilities: "riverside walk, benches"
+  
+  - name: Italian Bistro
+    x: 350
+    y: 300
+    type: restaurant
+    attributes:
+      cuisine: "Italian"
+      price_range: "$$$"
+      specialties: "pasta, pizza"
+  
+  - name: Science Museum
+    x: 800
+    y: 600
+    type: museum
+    attributes:
+      opening_hours: "9:00-17:00"
+      entry_fee: "8 USD"
+      exhibitions: "space, technology, physics"
+
+visitors:
+  - name: Alice Johnson
+    nationality: USA
+    visits:
+      - poi_id: 1
+        date: "2024-01-15"
+        rating: 5
+      - poi_id: 2
+        date: "2024-01-16"
+        rating: 4
+      - poi_id: 3
+        date: "2024-02-10"
+        rating: 5
+  
+  - name: Bob Smith
+    nationality: UK
+    visits:
+      - poi_id: 1
+        date: "2024-01-20"
+        rating: 4
+      - poi_id: 5
+        date: "2024-01-20"
+      - poi_id: 6
+        date: "2024-02-01"
+        rating: 5
+  
+  - name: Charlie Chen
+    nationality: China
+    visits:
+      - poi_id: 2
+        date: "2024-01-25"
+        rating: 5
+      - poi_id: 4
+        date: "2024-01-25"
+        rating: 4
+  
+  - name: Diana Martinez
+    nationality: Spain
+    visits:
+      - poi_id: 1
+        date: "2024-02-05"
+        rating: 5
+      - poi_id: 3
+        date: "2024-02-05"
+        rating: 5
+      - poi_id: 6
+        date: "2024-02-06"
+        rating: 4
+      - poi_id: 2
+        date: "2024-02-10"
+        rating: 5
+  
+  - name: Ethan Brown
+    nationality: Canada
+    visits:
+      - poi_id: 5
+        date: "2024-02-12"
+        rating: 4
+      - poi_id: 1
+        date: "2024-02-15"
+        rating: 5
